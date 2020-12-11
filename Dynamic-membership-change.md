@@ -4,7 +4,7 @@ Dynamic membership change allows you to add or remove nodes from your cluster wi
 
 ## Add new node:
 > * call `_addNodeToCluster` with new node argument on one of the existing nodes
-> * ensure that node was added - wait for callback or call _printStatus (except adding the second node. When switching from 1-node cluster to 2-node cluster you don't need to wait confirmation)
+> * ensure that node was added - wait for callback or call `_printStatus` (except adding the second node. When switching from 1-node cluster to 2-node cluster you don't need to wait confirmation)
 > * launch new node with correct (new one) initial `otherNodesAddrs`
 
 ## Remove node:
